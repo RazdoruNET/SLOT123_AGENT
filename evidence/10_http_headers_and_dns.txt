@@ -1,0 +1,186 @@
+HTTP-ЗАГОЛОВКИ И DNS (снято 11.12.2026, 23:32-23:35 МСК)
+
+==================================================================
+URL: https://www.pgduma.ru/news/?%2Fnews%2F=&PAGEN_1=682
+--- DNS A/AAAA:
+  A: 109.95.213.93
+--- Ответ (curl -I, без следования редиректам):
+HTTP/2 200 
+server: nginx
+date: Fri, 11 Dec 2026 20:33:10 GMT
+content-type: text/html; charset=UTF-8
+x-powered-by: PHP/8.2.36
+x-powered-cms: Bitrix Site Manager (622909af65a99e964bdb0ddf1f2df8ef)
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+set-cookie: PHPSESSID=wg0J4po3JolPZgm3FTpp9dwFgdQS3ocC; path=/; domain=www.pgduma.ru; HttpOnly
+strict-transport-security: max-age=31536000;
+
+
+==================================================================
+URL: https://rulebender.zeltopia.com/
+--- DNS A/AAAA:
+  A: 104.21.18.210
+  A: 172.67.183.93
+  AAAA: 2606:4700:3035::ac43:b75d
+  AAAA: 2606:4700:3033::6815:12d2
+--- Ответ (curl -I, без следования редиректам):
+HTTP/2 200 
+date: Fri, 11 Dec 2026 20:33:12 GMT
+content-type: text/html
+server: cloudflare
+last-modified: Wed, 05 Aug 2026 12:21:03 GMT
+accept-ranges: bytes
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=4vB8wusTJmH7fcDk0LFs357jY%2Fs%2B%2B9I71uo6A0RKeBU1I7HAQIdrBcXMpms19tRLnmcGsDdx9Ql1SB1GRJcqGm4t%2BN2Z1Rxbf8owGrn%2BY9o8Wn7uLsTgtFLafcYIViVbXul7kYT3IOxGlg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+cf-ray: a687434b5ff18b0c-ARN
+alt-svc: h3=":443"; ma=86400
+
+
+==================================================================
+URL: https://kualitas123.com/beranda
+--- DNS A/AAAA:
+  A: 8.47.69.0
+  A: 8.6.112.0
+  AAAA: 2a06:98c1:3122:8000::
+  AAAA: 2a06:98c1:3123:8000::
+--- Ответ (curl -I, без следования редиректам):
+HTTP/2 307 
+date: Fri, 11 Dec 2026 20:33:13 GMT
+content-type: text/html; charset=utf-8
+location: https://soul.slot123new.com/
+server: cloudflare
+x-robots-tag: noindex, nofollow
+x-content-type-options: nosniff
+x-frame-options: DENY
+referrer-policy: no-referrer
+x-xss-protection: 0
+permissions-policy: geolocation=(), microphone=(), camera=(), fullscreen=(self)
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+vary: RSC, Next-Router-State-Tree, Next-Router-Prefetch, Accept-Encoding
+link: </_next/static/media/e4af272ccee01ff0-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2"
+x-powered-by: Next.js
+cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=f3JWZq11IGuzhZdWZoU%2ByegrGahX7rEMFtIWym%2F6Gq%2BJM%2F6S4ZCn9gh9EH%2BPuPR7HLnLN3TWkawfW9sJvBWILGa65ovH8xpmvPdtc2JjCZ%2FO6PyGosYaAPf99fTW%2F%2B%2F8DQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a6874357ac340d2c-ARN
+
+
+==================================================================
+URL: https://kueleker.buzz/
+--- DNS A/AAAA:
+  A: 104.21.63.248
+  A: 172.67.173.99
+  AAAA: 2606:4700:3033::ac43:ad63
+  AAAA: 2606:4700:3031::6815:3ff8
+--- Ответ (curl -I, без следования редиректам):
+HTTP/2 200 
+date: Fri, 11 Dec 2026 20:33:14 GMT
+content-type: text/html
+server: cloudflare
+last-modified: Wed, 11 Nov 2026 04:10:48 GMT
+vary: Accept-Encoding
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=jyo%2FZLAXYcrKu39omcbVatalI54r1L5%2BA82i16jR4UffxiWT2PYHFzQ1glNIpq%2FKh0prCchdVE6uVycVoes8CWjqHdZcjVZvuXL%2FumVktuqL%2F%2BxffdP8kLLNSQMfKdNb"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+cf-ray: a687435d3c8b49bd-ARN
+alt-svc: h3=":443"; ma=86400
+
+
+==================================================================
+URL: https://cdn.lupacarigambar.com/WEBP/SLOT123/element/logo.webp
+--- DNS A/AAAA:
+  A: 104.21.36.242
+  A: 172.67.201.96
+  AAAA: 2606:4700:3033::6815:24f2
+  AAAA: 2606:4700:3030::ac43:c960
+--- Ответ (curl -I, без следования редиректам):
+HTTP/2 200 
+date: Fri, 11 Dec 2026 20:33:14 GMT
+content-type: image/webp
+content-length: 140148
+server: cloudflare
+last-modified: Sun, 26 Jan 2025 12:20:58 GMT
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+etag: "679628aa-22374"
+expires: Thu, 31 Dec 2037 23:55:55 GMT
+cache-control: max-age=315360000
+access-control-allow-origin: *
+accept-ranges: bytes
+age: 689092
+cf-cache-status: HIT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=LK%2FFD5Fed9FyEtTiC7zGn9hDkuSb3XGiSJLwwSnsOnK256ghn2EUC187ufj22KVdDWAaTZV6Xp2SnoQyo4AraIyQ2W9sZRFlDmn1FTnRYfZX3WpU1W6vsVHw5Ekhz4TuvmM59LAoVFuz"}]}
+cf-ray: a68743625ba3a92a-ARN
+alt-svc: h3=":443"; ma=86400
+
+
+==================================================================
+URL: https://meubelkayumurah.pics/
+--- DNS A/AAAA:
+  A: 104.21.87.182
+  A: 172.67.145.142
+  AAAA: 2606:4700:3032::6815:57b6
+  AAAA: 2606:4700:3035::ac43:918e
+--- Ответ (curl -I, без следования редиректам):
+HTTP/2 200 
+date: Fri, 11 Dec 2026 20:33:15 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+link: <https://meubelkayumurah.pics/wp-json/>; rel="https://api.w.org/"
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=PCQpj2jTRX7YrTfO0GMuIQ2tFW6bgIuGRzoknmZExonuUx1w%2BYHwuQKeNfENJTZ3qvZfd3Q6Ya5iFAAleDME67zVctXv1B08wOK%2FW7aVGuVtwZLf6XqmCjbjsI%2B6CDXDODWDA1idig%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a6874363fc6e05fb-ARN
+alt-svc: h3=":443"; ma=86400
+
+
+==================================================================
+URL: https://cutt.ly/rtptokek
+--- DNS A/AAAA:
+  A: 8.47.69.0
+  A: 8.6.112.0
+  AAAA: 2a06:98c1:3123:8000::
+  AAAA: 2a06:98c1:3122:8000::
+--- Ответ (curl -I, без следования редиректам):
+HTTP/2 302 
+date: Fri, 11 Dec 2026 20:33:16 GMT
+content-type: text/html; charset=UTF-8
+location: https://cutt.ly/guard/rtptokek
+set-cookie: PHPSESSID=d3a9cb51cc36e912dd3fafac42a8c5bf; path=/; secure
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-cache, no-store, must-revalidate, max-age=0
+pragma: no-cache
+x-xss-protection: 1; mode=block
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+cf-cache-status: DYNAMIC
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+referrer-policy: same-origin
+server: cloudflare
+cf-ray: a687436b38f66a8c-ARN
+alt-svc: h3=":443"; ma=86400
+
+
+==================================================================
+URL: https://soul.slot123new.com/  (цель редиректа 307 с https://kualitas123.com/beranda)
+--- DNS A/AAAA:
+  A: fallback.forinfour.com.
+  A: 77.232.140.2
+  A: 77.232.140.3
+  A: 77.232.140.1
+  AAAA: fallback.forinfour.com.
+--- Ответ:
+HTTP/2 403 
+date: Fri, 11 Dec 2026 20:33:42 GMT
+content-type: text/html; charset=UTF-8
+cache-control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+expires: Thu, 01 Jan 1970 00:00:01 GMT
+referrer-policy: same-origin
+x-frame-options: SAMEORIGIN
+server: cloudflare
+cf-ray: a687440e4e9e9da3-DME
+
+

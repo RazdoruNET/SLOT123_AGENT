@@ -1,58 +1,94 @@
 ЖУРНАЛ ФИКСАЦИИ ДОКАЗАТЕЛЬСТВ
-Дата и время фиксации: 11.12.2026, 22:43–22:58 (МСК, UTC+3).
-Среда: macOS, Google Chrome 158 (интегрированный браузер VS Code и headless-режим Chrome).
+Дата и время фиксации: 11.12.2026, 21:15–23:35 (МСК, UTC+3).
+Среда фиксации: macOS; Google Chrome 158 (интегрированный браузер и headless-режим); curl.
 Все файлы находятся в папке evidence рядом с этим журналом.
 
-1) 00_pgduma_normal.jpg
-   URL: https://www.pgduma.ru/news/?%2Fnews%2F=&PAGEN_1=682
-   Что зафиксировано: страница при обычном обращении (User-Agent обычного браузера)
-   отдаёт легитимный сайт «Пензенская городская Дума», раздел «Новости» (title «Новости»).
+МЕТОДИКА
+1) Один и тот же URL https://www.pgduma.ru/news/?%2Fnews%2F=&PAGEN_1=682 запрошен дважды:
+   - с User-Agent обычного браузера (Chrome) — получена легитимная страница;
+   - с User-Agent «Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)» —
+     получена подменённая страница SLOT123. Это признак клоакинга.
+2) Скриншоты страниц сделаны браузером без редактирования изображения.
+3) HTML сохранён в том виде, в котором получен от сервера. Для лендинга rulebender.zeltopia.com
+   полный HTML собран постранично HTTP Range-запросами (сервер обрывает длинные ответы),
+   байты склеены в исходном порядке; итоговый файл завершается тегом </html>.
+4) Контрольные суммы SHA-256 рассчитаны по сохранённым файлам.
+5) Время в имени файла 01 — UTC; остальные подписи даны по МСК.
 
-2) 01_pgduma_cloaked_googlebot_2026-12-11T19-43-00-681Z.png
-   01_pgduma_cloaked_googlebot.html
-   URL: тот же — https://www.pgduma.ru/news/?%2Fnews%2F=&PAGEN_1=682
-   User-Agent при запросе: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
-   Что зафиксировано: по тому же URL поисковому роботу отдаётся ДРУГАЯ страница —
-   индонезийский лендинг «SLOT123» (азартные игры). Это клоакинг.
-   В HTML: title «SLOT123: Penyedia Layanan Bermain Game Prestige Yang Jarang Diketahui»,
-   canonical на https://pgduma.ru/news/, ссылки на rulebender.zeltopia.com, kueleker.buzz,
-   cdn.lupacarigambar.com, соцпрофили SLOT123.
-   SHA-256 (HTML): 8638ee86c838c011fce91094af75b524d73669edafed1d8841d5a070dbe9c2ba
+ПЕРЕЧЕНЬ ФАЙЛОВ И КОНТРОЛЬНЫЕ СУММЫ SHA-256
 
-3) 02_slot123_landing.jpg, 02b_slot123_landing_headline.jpg
-   URL: https://rulebender.zeltopia.com/  (цель кнопок «Bergabung»/Daftar/Masuk/Live Chat
-   с клоакнутой страницы pgduma.ru)
-   Что зафиксировано: страница казино SLOT123 — логотип SLOT123, кнопка DAFTAR,
-   нижняя панель Login / Daftar / Chat. (Часть баннеров не отобразилась из-за блокировки
-   сторонних CDN в сети фиксации.)
+00_pgduma_normal.jpg
+  Размер: 142012 байт
+  SHA-256: 55b35283c8073662ff5df74f9d310d745c33859c96d12e511c8c3f3438f40c91
+  Описание: Скриншот https://www.pgduma.ru/news/?%2Fnews%2F=&PAGEN_1=682 при обычном User-Agent: легитимная страница «Пензенская городская Дума», раздел «Новости» (title «Новости»).
 
-4) 03_slot123_landing_full.html
-   URL: https://rulebender.zeltopia.com/
-   Что зафиксировано: полный исходный код страницы (собран постранично HTTP Range-запросами,
-   т.к. сервер обрывает длинные ответы). Содержит:
-   - кнопки Daftar/Login на https://kualitas123.com/daftar, /login, /beranda;
-   - кнопка «Live Chat»:
-     <a href="https://secure.livechatinc.com/licence/16961703/v2/open_chat.cgi"
-        target="_blank" rel="nofollow noopener"
-        class="js_live_chat_link live-chat-link">…Chat</a>
-   SHA-256 (HTML): c3790442946fffff463d3ab1c3fb2960784ef246c2f87313e9843483f47e8ca2
+01_pgduma_cloaked_googlebot_2026-12-11T19-43-00-681Z.png
+  Размер: 783420 байт
+  SHA-256: 9ad0371065cf174262341e07764b4fc0e869e5dcf6ff11bd8011227febd1a249
+  Описание: Полностраничный скриншот того же URL при User-Agent Googlebot: подменённая страница «SLOT123» (клоакинг). Время в имени файла — UTC (19:43 UTC = 22:43 МСК).
 
-5) Ссылка чата поддержки казино
-   URL: https://secure.livechatinc.com/licence/16961703/v2/open_chat.cgi
-   LiveChat (livechatinc.com) — легитимный сервис онлайн-чата; номер 16961703 —
-   идентификатор (лицензия) аккаунта LiveChat, публичный, не логин/пароль.
-   Примечание: в сети фиксации виджет не отрисовывается (сервер cdn.livechatinc.com
-   закрывает соединения при загрузке модулей: ERR_CONNECTION_CLOSED), поэтому скриншот
-   окна чата не сделан — страница пустая. Сама ссылка и её размещение на лендинге
-   зафиксированы в п.4.
+01_pgduma_cloaked_googlebot.html
+  Размер: 39836 байт
+  SHA-256: 8638ee86c838c011fce91094af75b524d73669edafed1d8841d5a070dbe9c2ba
+  Описание: HTML, полученный от pgduma.ru при User-Agent Googlebot (сохранён без изменений).
 
-Контрольные суммы SHA-256 всех файлов:
-55b35283c8073662ff5df74f9d310d745c33859c96d12e511c8c3f3438f40c91  00_pgduma_normal.jpg
-8638ee86c838c011fce91094af75b524d73669edafed1d8841d5a070dbe9c2ba  01_pgduma_cloaked_googlebot.html
-9ad0371065cf174262341e07764b4fc0e869e5dcf6ff11bd8011227febd1a249  01_pgduma_cloaked_googlebot_2026-12-11T19-43-00-681Z.png
-7099ed18d1070a7de3c5387c42e05852699967bde607895b815da77ee0227499  02_slot123_landing.jpg
-2f5a212500112395fbee8fa831682ed2d934ecdf4c53a10cca83998480b8b2f3  02b_slot123_landing_headline.jpg
-c3790442946fffff463d3ab1c3fb2960784ef246c2f87313e9843483f47e8ca2  03_slot123_landing_full.html
+02_slot123_landing.jpg
+  Размер: 30620 байт
+  SHA-256: 7099ed18d1070a7de3c5387c42e05852699967bde607895b815da77ee0227499
+  Описание: Скриншот https://rulebender.zeltopia.com/ (верх страницы): логотип SLOT123, кнопка DAFTAR, нижняя панель Login/Daftar/Chat.
 
-Примечание: время в имени файла 01 — UTC (19:43 UTC = 22:43 МСК).
-Скриншоты не редактировались; HTML сохранён как получен от сервера.
+02b_slot123_landing_headline.jpg
+  Размер: 33731 байт
+  SHA-256: 2f5a212500112395fbee8fa831682ed2d934ecdf4c53a10cca83998480b8b2f3
+  Описание: Скриншот того же лендинга (прокрутка): логотип SLOT123 и кнопка Chat (иконка чата).
+
+03_slot123_landing_full.html
+  Размер: 33781 байт
+  SHA-256: c3790442946fffff463d3ab1c3fb2960784ef246c2f87313e9843483f47e8ca2
+  Описание: Полный исходный код лендинга (собран HTTP Range-запросами). Содержит кнопки Daftar/Login на kualitas123.com и ссылку LiveChat licence/16961703.
+
+05_kualitas123.png
+  Размер: 69899 байт
+  SHA-256: 533e23223b9488d832828d07f298d5dd88a210f5cd983368fec750838065a578
+  Описание: Скриншот https://kualitas123.com/beranda: страница блокировки Cloudflare («Sorry, you have been blocked»), т.к. сервер отдаёт 307 на soul.slot123new.com и требует проверки.
+
+06_kueleker_buzz.png
+  Размер: 383005 байт
+  SHA-256: 13a28e24b67673764733b4811a38403fc480e7d5111076471da1c0d7fc417160
+  Описание: Скриншот https://kueleker.buzz/ — хост статики/баннеров кампании («KUELEKER BUZZ — Content Delivery»).
+
+07_cdn_lupacarigambar_logo.png
+  Размер: 51234 байт
+  SHA-256: 9828c643cd331e8e0cee614b7e640e9bd720106ffa81fbff7456b188abab674f
+  Описание: Скриншот https://cdn.lupacarigambar.com/WEBP/SLOT123/element/logo.webp — логотип SLOT123.
+
+08_meubelkayumurah_pics.png
+  Размер: 59400 байт
+  SHA-256: 5e2b50772f3a27f998ac4dd7f8f0c74707e02d850e8b535db62b97a04ad27d0f
+  Описание: Скриншот https://meubelkayumurah.pics/ — сторонний сайт (мебель/интерьеры), в каталоге /wp-content/uploads/ которого размещены изображения казино (в т.ч. login-1.png, iconwa.png). Признак использования взломанного сайта как хостинга картинок.
+
+09_cuttly_rtptokek.png
+  Размер: 153105 байт
+  SHA-256: 4cb0f4259d43078be1d9aec286f2d4ea5f29de53ad8d89854a92a2e3a1456340
+  Описание: Скриншот https://cutt.ly/rtptokek — сервис сокращения ссылок заблокировал переход как подозрительный («Cuttly Safe Redirecting system blocked this redirect»).
+
+10_http_headers_and_dns.txt
+  Размер: 7378 байт
+  SHA-256: 79a55d5d208449ca1a551acdb8860bb02eb37afd3aee48332c515a9f84d6bba7
+  Описание: HTTP-заголовки и DNS-записи для всех доменов на момент фиксации (включая редирект kualitas123.com → soul.slot123new.com).
+
+11_soul_slot123new.png
+  Размер: 69899 байт
+  SHA-256: 533e23223b9488d832828d07f298d5dd88a210f5cd983368fec750838065a578
+  Описание: Скриншот https://soul.slot123new.com/ (цель редиректа с kualitas123.com): страница блокировки Cloudflare, HTTP 403.
+
+ОГРАНИЧЕНИЯ ФИКСАЦИИ
+- Страница чата https://secure.livechatinc.com/licence/16961703/v2/open_chat.cgi открывается,
+  но виджет LiveChat в сети фиксации не отрисовывается: CDN cdn.livechatinc.com закрывает
+  соединения при загрузке модулей (ERR_CONNECTION_CLOSED). Поэтому скриншот окна чата пуст
+  и в материалы не включён. Сама ссылка и её размещение на лендинге зафиксированы в 03_slot123_landing_full.html.
+- Часть баннеров лендинга не отобразилась из-за блокировки сторонних CDN в сети фиксации.
+- Домены kualitas123.com и soul.slot123new.com отдают страницу блокировки Cloudflare (403) для IP фиксации;
+  это зафиксировано скриншотами 05 и 11 и заголовками в 10_http_headers_and_dns.txt.
+
+Скриншоты не редактировались; HTML сохранён как получен от сервера (с учётом оговорки о сборке по Range).
