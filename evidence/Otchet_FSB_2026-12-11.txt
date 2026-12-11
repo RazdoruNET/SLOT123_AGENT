@@ -65,6 +65,34 @@ Jarang Diketahui»), с каноническим адресом https://pgduma.r
   - https://cutt.ly/rtptokek — сокращённая ссылка (сервис cutt.ly блокирует переход
     как подозрительный).
 
+2.1. ВЛАДЕЛЕЦ ДОМЕНА zeltopia.com
+
+Публично владелец домена не раскрывается. По данным WHOIS/RDAP на 11.12.2026:
+
+  - текущая регистрация: 24.06.2026 (при этом домен имеет историю: в архиве
+    Wayback Machine www.zeltopia.com фиксировался ещё в 2010–2011 гг., то есть
+    вероятна перерегистрация выкупленного домена);
+  - регистратор: Hosting Concepts B.V. d/b/a Registrar.eu (Openprovider),
+    IANA ID 1647, abuse@registrar.eu, тел. +31.104482297;
+  - в WHOIS: Registrant Organization — Dynadot, LLC (US), при этом имя, адрес,
+    телефон и e-mail скрыты (REDACTED FOR PRIVACY); фактический владелец
+    публично не раскрыт;
+  - NS: adelaide.ns.cloudflare.com, cory.ns.cloudflare.com; IP 172.67.183.93,
+    104.21.18.210 (Cloudflare); корневой домен отдаёт HTTP 522, работают
+    поддомены;
+  - по данным Certificate Transparency (CertSpotter) выявлено 22 уникальных
+    имени, в том числе поддомены: apatu, beatdown, berseteru, dewa11kiw,
+    dongdongdong, homecoming, ikanteri, ipm, jakarta, ketokanazaib, kipastop,
+    mabokinternet, moveon, piwt, rulebender, sayangnadin, shukaku, tepukol,
+    yamahahahaha, www;
+  - выборочная проверка 11.12.2026: jakarta.zeltopia.com и shukaku.zeltopia.com
+    отдают такие же страницы SLOT123 (кнопки DAFTAR, LOGIN, LIVE CHAT 24/7).
+
+Вывод: zeltopia.com используется как «ферма» дорвей-страниц под SLOT123,
+а не как обычный сайт. Установление фактического владельца возможно только
+путём направления запросов регистратору (Registrar.eu / Openprovider),
+компании Cloudflare и сервису Dynadot (данные о заказчике, оплате и логах).
+
 Контактные данные, указанные на подменённой странице: телефон +62-8946-113-4615,
 языки ID/EN, режим 24 часа. Соцпрофили: https://www.facebook.com/SLOT123,
 https://twitter.com/SLOT123, https://www.instagram.com/SLOT123.
@@ -113,7 +141,14 @@ https://twitter.com/SLOT123, https://www.instagram.com/SLOT123.
   9) 09_cuttly_rtptokek.png — блокировка сокращённой ссылки сервисом cutt.ly;
   10) 10_http_headers_and_dns.txt — HTTP-заголовки и DNS-записи доменов
      (включая цепочку редиректов kualitas123.com → soul.slot123new.com);
-  11) evidence-log.txt — журнал фиксации с перечнем файлов и SHA-256.
+  11) evidence-log.txt — журнал фиксации с перечнем файлов и SHA-256;
+  12) 12_zeltopia_whois_rdap.txt — WHOIS/RDAP домена zeltopia.com
+      (регистратор, даты, NS, IP, скрытые данные владельца);
+  13) 13_zeltopia_subdomains.txt — перечень поддоменов zeltopia.com
+      по данным Certificate Transparency (CertSpotter);
+  14) 14_jakarta_zeltopia.png, 15) 15_shukaku_zeltopia.png — скриншоты
+      поддоменов jakarta.zeltopia.com и shukaku.zeltopia.com со страницами
+      SLOT123 (DAFTAR / LOGIN / LIVE CHAT 24/7).
 
 Ограничение: страница чата LiveChat открывается, но виджет в сети фиксации
 не отрисовывается (CDN cdn.livechatinc.com закрывает загрузку модулей), поэтому

@@ -23,8 +23,15 @@
 | 08_meubelkayumurah_pics.png | Сторонний сайт мебели, используемый как хранилище картинок казино |
 | 09_cuttly_rtptokek.png | Сокращённая ссылка cutt.ly/rtptokek, заблокированная сервисом как подозрительная |
 | 10_http_headers_and_dns.txt | HTTP-заголовки и DNS всех доменов, включая редирект kualitas123.com → soul.slot123new.com |
+| 12_zeltopia_whois_rdap.txt | WHOIS/RDAP домена zeltopia.com: регистратор, даты, NS, IP, скрытые данные владельца |
+| 13_zeltopia_subdomains.txt | Поддомены zeltopia.com по Certificate Transparency (22 имени) |
+| 14_jakarta_zeltopia.png, 15_shukaku_zeltopia.png | Соседние поддомены zeltopia.com с теми же страницами SLOT123 (DAFTAR/LOGIN/LIVE CHAT 24/7) |
 
 Цепочка: **pgduma.ru (клоакинг) → rulebender.zeltopia.com (SLOT123) → kualitas123.com → soul.slot123new.com**, чат поддержки — **LiveChat licence 16961703**, картинки — kueleker.buzz, cdn.lupacarigambar.com, meubelkayumurah.pics.
+
+## Владелец zeltopia.com
+
+Публично не раскрыт: в WHOIS Registrant Organization — `Dynadot, LLC` (США), остальные данные `REDACTED FOR PRIVACY`. Регистратор — Hosting Concepts B.V. d/b/a Registrar.eu (Openprovider), `abuse@registrar.eu`. Текущая регистрация — 24.06.2026 (домен с историей с 2010 г.), DNS — Cloudflare, корень отдаёт HTTP 522. По Certificate Transparency у домена 22 имени-поддомена (apatu, beatdown, dewa11kiw, jakarta, rulebender, shukaku, tepukol и др.) — это «ферма» дорвей-страниц; jakarta и shukaku отдают те же страницы SLOT123.
 
 ## Как читать материалы
 

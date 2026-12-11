@@ -1,0 +1,34 @@
+CERTIFICATE TRANSPARENCY: поддомены zeltopia.com
+Дата запроса: 11.12.2026 23:47 МСК
+Источник: CertSpotter API, https://api.certspotter.com/v1/issuances?domain=zeltopia.com&include_subdomains=true&expand=dns_names
+Всего выпусков сертификатов в ответе: 28
+Уникальных имён: 22
+
+Уникальные имена (DNS names):
+  *.zeltopia.com
+  apatu.zeltopia.com
+  beatdown.zeltopia.com
+  berseteru.zeltopia.com
+  dewa11kiw.zeltopia.com
+  dongdongdong.zeltopia.com
+  homecoming.zeltopia.com
+  ikanteri.zeltopia.com
+  ipm.zeltopia.com
+  jakarta.zeltopia.com
+  ketokanazaib.zeltopia.com
+  kipastop.zeltopia.com
+  mabokinternet.zeltopia.com
+  moveon.zeltopia.com
+  piwt.zeltopia.com
+  rulebender.zeltopia.com
+  sayangnadin.zeltopia.com
+  shukaku.zeltopia.com
+  tepukol.zeltopia.com
+  www.zeltopia.com
+  yamahahahaha.zeltopia.com
+  zeltopia.com
+
+Проверка выборочных поддоменов 11.12.2026:
+  jakarta.zeltopia.com  -> страница SLOT123 (title: 'SLOT123: Tempat Hiburan Pilihan Anak Jakarta Ratusan Koleksi Tersedia')
+  shukaku.zeltopia.com  -> страница SLOT123 (title: 'SLOT123: Rasakan Bermain Game Petualangan Bersama Kerabat Sejati')
+  (скриншоты: 14_jakarta_zeltopia.png, 15_shukaku_zeltopia.png)

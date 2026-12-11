@@ -30,6 +30,9 @@
 | [08_meubelkayumurah_pics.png](evidence/08_meubelkayumurah_pics.png) | Сторонний сайт мебели, используемый как хранилище картинок казино |
 | [09_cuttly_rtptokek.png](evidence/09_cuttly_rtptokek.png) | Сокращённая ссылка cutt.ly/rtptokek, заблокированная сервисом |
 | [10_http_headers_and_dns.txt](evidence/10_http_headers_and_dns.txt) | HTTP-заголовки и DNS всех доменов, включая редирект kualitas123.com → soul.slot123new.com |
+| [12_zeltopia_whois_rdap.txt](evidence/12_zeltopia_whois_rdap.txt) | WHOIS/RDAP домена zeltopia.com: регистратор, даты, NS, IP, скрытые данные владельца |
+| [13_zeltopia_subdomains.txt](evidence/13_zeltopia_subdomains.txt) | Поддомены zeltopia.com по Certificate Transparency (22 имени) |
+| [14_jakarta_zeltopia.png](evidence/14_jakarta_zeltopia.png), [15_shukaku_zeltopia.png](evidence/15_shukaku_zeltopia.png) | Соседние поддомены zeltopia.com с теми же страницами SLOT123 (DAFTAR/LOGIN/LIVE CHAT 24/7) |
 
 ## Зафиксированная цепочка
 
@@ -42,6 +45,8 @@ pgduma.ru/news/            (клоакинг: Googlebot видит SLOT123)
         └─ ассеты: kueleker.buzz, cdn.lupacarigambar.com, meubelkayumurah.pics
    └─ cutt.ly/rtptokek                 сокращённая ссылка (заблокирована cutt.ly)
 ```
+
+**Владелец zeltopia.com:** публично не раскрыт — в WHOIS `Registrant Organization: Dynadot, LLC` (США), остальные данные `REDACTED FOR PRIVACY`. Регистратор — Hosting Concepts B.V. d/b/a Registrar.eu (Openprovider), `abuse@registrar.eu`; текущая регистрация 24.06.2026 (домен с историей с 2010 г.), DNS Cloudflare, корень отдаёт HTTP 522. По Certificate Transparency — 22 имени-поддомена (apatu, beatdown, dewa11kiw, jakarta, rulebender, shukaku и др.), то есть это «ферма» дорвей-страниц; jakarta и shukaku отдают те же страницы SLOT123. Подробнее — раздел 2.1 отчёта и файлы 12–15.
 
 ## Как читать материалы
 
@@ -60,7 +65,7 @@ shasum -a 256 SLOT123_evidence_2026-12-11.zip
 ```
 
 Ожидаемый SHA-256 архива на момент сборки:
-`1e2b397675fb3de22f6e19313c1b5e47b954b488f131d3f9e81a0c6b6340f020`
+`95f92ea2757c9248db911e8f82064737fae8a88195948aead36fd46c25579b06`
 
 Если файлы в `evidence/` менялись после сборки архива, хеш архива изменится — пересоберите ZIP и обновите `.sha256`.
 
