@@ -1,0 +1,58 @@
+ЖУРНАЛ ФИКСАЦИИ ДОКАЗАТЕЛЬСТВ
+Дата и время фиксации: 11.12.2026, 22:43–22:58 (МСК, UTC+3).
+Среда: macOS, Google Chrome 158 (интегрированный браузер VS Code и headless-режим Chrome).
+Все файлы находятся в папке evidence рядом с этим журналом.
+
+1) 00_pgduma_normal.jpg
+   URL: https://www.pgduma.ru/news/?%2Fnews%2F=&PAGEN_1=682
+   Что зафиксировано: страница при обычном обращении (User-Agent обычного браузера)
+   отдаёт легитимный сайт «Пензенская городская Дума», раздел «Новости» (title «Новости»).
+
+2) 01_pgduma_cloaked_googlebot_2026-12-11T19-43-00-681Z.png
+   01_pgduma_cloaked_googlebot.html
+   URL: тот же — https://www.pgduma.ru/news/?%2Fnews%2F=&PAGEN_1=682
+   User-Agent при запросе: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+   Что зафиксировано: по тому же URL поисковому роботу отдаётся ДРУГАЯ страница —
+   индонезийский лендинг «SLOT123» (азартные игры). Это клоакинг.
+   В HTML: title «SLOT123: Penyedia Layanan Bermain Game Prestige Yang Jarang Diketahui»,
+   canonical на https://pgduma.ru/news/, ссылки на rulebender.zeltopia.com, kueleker.buzz,
+   cdn.lupacarigambar.com, соцпрофили SLOT123.
+   SHA-256 (HTML): 8638ee86c838c011fce91094af75b524d73669edafed1d8841d5a070dbe9c2ba
+
+3) 02_slot123_landing.jpg, 02b_slot123_landing_headline.jpg
+   URL: https://rulebender.zeltopia.com/  (цель кнопок «Bergabung»/Daftar/Masuk/Live Chat
+   с клоакнутой страницы pgduma.ru)
+   Что зафиксировано: страница казино SLOT123 — логотип SLOT123, кнопка DAFTAR,
+   нижняя панель Login / Daftar / Chat. (Часть баннеров не отобразилась из-за блокировки
+   сторонних CDN в сети фиксации.)
+
+4) 03_slot123_landing_full.html
+   URL: https://rulebender.zeltopia.com/
+   Что зафиксировано: полный исходный код страницы (собран постранично HTTP Range-запросами,
+   т.к. сервер обрывает длинные ответы). Содержит:
+   - кнопки Daftar/Login на https://kualitas123.com/daftar, /login, /beranda;
+   - кнопка «Live Chat»:
+     <a href="https://secure.livechatinc.com/licence/16961703/v2/open_chat.cgi"
+        target="_blank" rel="nofollow noopener"
+        class="js_live_chat_link live-chat-link">…Chat</a>
+   SHA-256 (HTML): c3790442946fffff463d3ab1c3fb2960784ef246c2f87313e9843483f47e8ca2
+
+5) Ссылка чата поддержки казино
+   URL: https://secure.livechatinc.com/licence/16961703/v2/open_chat.cgi
+   LiveChat (livechatinc.com) — легитимный сервис онлайн-чата; номер 16961703 —
+   идентификатор (лицензия) аккаунта LiveChat, публичный, не логин/пароль.
+   Примечание: в сети фиксации виджет не отрисовывается (сервер cdn.livechatinc.com
+   закрывает соединения при загрузке модулей: ERR_CONNECTION_CLOSED), поэтому скриншот
+   окна чата не сделан — страница пустая. Сама ссылка и её размещение на лендинге
+   зафиксированы в п.4.
+
+Контрольные суммы SHA-256 всех файлов:
+55b35283c8073662ff5df74f9d310d745c33859c96d12e511c8c3f3438f40c91  00_pgduma_normal.jpg
+8638ee86c838c011fce91094af75b524d73669edafed1d8841d5a070dbe9c2ba  01_pgduma_cloaked_googlebot.html
+9ad0371065cf174262341e07764b4fc0e869e5dcf6ff11bd8011227febd1a249  01_pgduma_cloaked_googlebot_2026-12-11T19-43-00-681Z.png
+7099ed18d1070a7de3c5387c42e05852699967bde607895b815da77ee0227499  02_slot123_landing.jpg
+2f5a212500112395fbee8fa831682ed2d934ecdf4c53a10cca83998480b8b2f3  02b_slot123_landing_headline.jpg
+c3790442946fffff463d3ab1c3fb2960784ef246c2f87313e9843483f47e8ca2  03_slot123_landing_full.html
+
+Примечание: время в имени файла 01 — UTC (19:43 UTC = 22:43 МСК).
+Скриншоты не редактировались; HTML сохранён как получен от сервера.
