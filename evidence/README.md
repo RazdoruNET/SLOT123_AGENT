@@ -26,6 +26,7 @@
 | 12_zeltopia_whois_rdap.txt | WHOIS/RDAP домена zeltopia.com: регистратор, даты, NS, IP, скрытые данные владельца |
 | 13_zeltopia_subdomains.txt | Поддомены zeltopia.com по Certificate Transparency (22 имени) |
 | 14_jakarta_zeltopia.png, 15_shukaku_zeltopia.png | Соседние поддомены zeltopia.com с теми же страницами SLOT123 (DAFTAR/LOGIN/LIVE CHAT 24/7) |
+| 16_passive_osint.txt | Пассивная сетевая разведка по всем доменам: DNS, WHOIS/RDAP, CT, публичная база Shodan InternetDB, ASN. Без активного сканирования |
 
 Цепочка: **pgduma.ru (клоакинг) → rulebender.zeltopia.com (SLOT123) → kualitas123.com → soul.slot123new.com**, чат поддержки — **LiveChat licence 16961703**, картинки — kueleker.buzz, cdn.lupacarigambar.com, meubelkayumurah.pics.
 

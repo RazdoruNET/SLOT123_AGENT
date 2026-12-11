@@ -33,6 +33,7 @@
 | [12_zeltopia_whois_rdap.txt](evidence/12_zeltopia_whois_rdap.txt) | WHOIS/RDAP домена zeltopia.com: регистратор, даты, NS, IP, скрытые данные владельца |
 | [13_zeltopia_subdomains.txt](evidence/13_zeltopia_subdomains.txt) | Поддомены zeltopia.com по Certificate Transparency (22 имени) |
 | [14_jakarta_zeltopia.png](evidence/14_jakarta_zeltopia.png), [15_shukaku_zeltopia.png](evidence/15_shukaku_zeltopia.png) | Соседние поддомены zeltopia.com с теми же страницами SLOT123 (DAFTAR/LOGIN/LIVE CHAT 24/7) |
+| [16_passive_osint.txt](evidence/16_passive_osint.txt) | Пассивная разведка по всем доменам: DNS, WHOIS/RDAP, CT, ASN, публичная база Shodan InternetDB (без сканирования портов) |
 
 ## Зафиксированная цепочка
 
@@ -65,7 +66,7 @@ shasum -a 256 SLOT123_evidence_2026-12-11.zip
 ```
 
 Ожидаемый SHA-256 архива на момент сборки:
-`95f92ea2757c9248db911e8f82064737fae8a88195948aead36fd46c25579b06`
+`4a43f939cda1e7aab56bc65ac0178c2d5ca91d3b1b99c420c98ac4c9a41e2321`
 
 Если файлы в `evidence/` менялись после сборки архива, хеш архива изменится — пересоберите ZIP и обновите `.sha256`.
 

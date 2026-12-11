@@ -1,0 +1,142 @@
+ПАССИВНАЯ СЕТЕВАЯ РАЗВЕДКА (OSINT): домены кампании SLOT123
+Дата и время сбора: 11.12.2026, 23:50–00:05 МСК
+
+ВАЖНО О МЕТОДЕ
+- Сбор выполнен ТОЛЬКО по публичным пассивным источникам: DNS, WHOIS/RDAP, Certificate Transparency,
+  публичная база Shodan InternetDB, HTTP-заголовки, архив Wayback.
+- Активное сканирование (nmap/masscan, перебор портов, сервисов и каталогов, попытки входа)
+  НЕ выполнялось: это требует письменного разрешения владельца ресурсов либо производства
+  следственных действий. Такое сканирование могло бы затронуть чужие сайты на общих IP Cloudflare
+  и испортить доказательственную базу. Активную проверку должны проводить уполномоченные органы.
+
+1. СВОДНАЯ ТАБЛИЦА
+
+pgduma.ru
+  A: 109.95.213.93
+  NS: ns1.handyhost.ru., ns2.handyhost.ru.
+  Registrar: -
+  Created: -
+
+zeltopia.com
+  A: 172.67.183.93, 104.21.18.210
+  NS: adelaide.ns.cloudflare.com., cory.ns.cloudflare.com.
+  Registrar: Hosting Concepts B.V. d/b/a Registrar.eu
+  Created: 2026-06-24T03:04:11Z
+
+rulebender.zeltopia.com
+  A: 104.21.18.210, 172.67.183.93
+  NS: -
+  Registrar: -
+  Created: -
+
+kualitas123.com
+  A: 8.47.69.0, 8.6.112.0
+  NS: carrera.ns.cloudflare.com., noel.ns.cloudflare.com.
+  Registrar: NameSilo, LLC
+  Created: 2026-01-30T06:26:01Z
+
+slot123new.com
+  A: 77.232.140.2, 77.232.140.3, 77.232.140.1
+  NS: katelyn.ns.cloudflare.com., ignat.ns.cloudflare.com.
+  Registrar: NameSilo, LLC
+  Created: 2026-12-07T07:04:04Z
+
+soul.slot123new.com
+  A: 77.232.140.3, 77.232.140.1, 77.232.140.2
+  NS: fallback.forinfour.com.
+  Registrar: -
+  Created: -
+
+kueleker.buzz
+  A: 104.21.63.248, 172.67.173.99
+  NS: adelaide.ns.cloudflare.com., cory.ns.cloudflare.com.
+  Registrar: -
+  Created: -
+
+lupacarigambar.com
+  A: 172.67.201.96, 104.21.36.242
+  NS: peyton.ns.cloudflare.com., ryleigh.ns.cloudflare.com.
+  Registrar: -
+  Created: -
+
+cdn.lupacarigambar.com
+  A: 104.21.36.242, 172.67.201.96
+  NS: -
+  Registrar: -
+  Created: -
+
+meubelkayumurah.pics
+  A: 104.21.87.182, 172.67.145.142
+  NS: donna.ns.cloudflare.com., pablo.ns.cloudflare.com.
+  Registrar: -
+  Created: -
+
+cutt.ly
+  A: 8.6.112.0, 8.47.69.0
+  NS: june.ns.cloudflare.com., ruben.ns.cloudflare.com.
+  Registrar: -
+  Created: -
+
+Дополнительно (WHOIS, проверено 11.12.2026):
+  kueleker.buzz        — создан 2025-01-08, регистратор Dynadot Inc, NS Cloudflare (cory/adelaide)
+  lupacarigambar.com   — создан 2024-02-15, регистратор Dynadot Inc, NS Cloudflare (peyton/ryleigh)
+  meubelkayumurah.pics — создан 2022-10-03, регистратор Dynadot Inc, NS Cloudflare (donna/pablo)
+  slot123new.com       — создан 2026-12-07 (за 4 дня до фиксации), регистратор NameSilo, NS Cloudflare (katelyn/ignat)
+  kualitas123.com      — создан 2026-01-30, регистратор NameSilo, NS Cloudflare (carrera/noel)
+
+2. АВТОНОМНЫЕ СИСТЕМЫ И ХОСТИНГ
+  AS13335  CLOUDFLARENET — Cloudflare, Inc., US (все сайты за Cloudflare-прокси)
+  AS50448  SYSTEM-SERVICE-AS — System Service Ltd., RU (HandyHost) — хостинг pgduma.ru, IP 109.95.213.93
+  AS209242 CLOUDFLARESPECTRUM — Cloudflare London, LLC, US;
+           для 77.232.140.0/24 WHOIS: netname Tech_Soft-v4, org-name Tech Soft Solution, country AE
+           (это диапазон Cloudflare Spectrum; A-записи slot123new.com — 77.232.140.1-3)
+
+  soul.slot123new.com: CNAME fallback.forinfour.com -> 77.232.140.1-3;
+  NS forinfour.com — kirk/stella.ns.cloudflare.com.
+
+3. ПОДДОМЕНЫ ПО CERTIFICATE TRANSPARENCY (CertSpotter)
+  zeltopia.com — 22 имени:
+    *.zeltopia.com; apatu; beatdown; berseteru; dewa11kiw; dongdongdong; homecoming;
+    ikanteri; ipm; jakarta; ketokanazaib; kipastop; mabokinternet; moveon; piwt;
+    rulebender; sayangnadin; shukaku; tepukol; www; yamahahahaha
+  slot123new.com       — *.slot123new.com, slot123new.com
+  kualitas123.com      — *.kualitas123.com, kualitas123.com
+  kueleker.buzz        — *.kueleker.buzz, kueleker.buzz, www.kueleker.buzz
+  lupacarigambar.com   — запрос ограничен (HTTP 429), повторить позже
+  meubelkayumurah.pics — запрос ограничен (HTTP 429), повторить позже
+
+4. ПАССИВНЫЕ ДАННЫЕ О ПОРТАХ/СЕРВИСАХ (Shodan InternetDB, публичная база)
+  ВАЖНО: это НЕ результат нашего сканирования. Для IP Cloudflare записи описывают общий edge
+  Cloudflare и чужие сайты на том же IP, а не скрытый origin SLOT123.
+
+  8.47.69.0 (Cloudflare edge; hostname cdnjs.cloudflare.com):
+    ports: 80, 443, 2053, 2082, 2083, 2086, 2087, 8080, 8443, 8880; tags: pqc
+  172.67.183.93 (Cloudflare edge; hostnames: valleyyouthhouse.org, www.valleyyouthhouse.org):
+    ports: 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096, 8080, 8443, 8880;
+    cpes: cloudflare, wordpress, php, redis, jquery, mysql (относятся к сайтам на этом общем IP)
+  172.67.145.142 (Cloudflare edge; hostname indus.uk.com):
+    ports: 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096, 8080, 8443, 8880
+  172.67.201.96 (Cloudflare edge): ports: 80, 443, 2052, 2053, 2082, 2083, 2086, 2087, 2095, 2096, 8080, 8443, 8880
+  Для 77.232.140.1-3, 109.95.213.93, 8.6.112.0, 104.21.x, 172.67.173.99 — публичных данных
+  InternetDB на момент запроса нет (таймауты/пустой ответ).
+
+5. ЧТО НЕ ДЕЛАЛОСЬ
+- Не запускались сканеры портов/сервисов и брутфорс.
+- Не выполнялись попытки авторизации, эксплуатации уязвимостей, обхода Cloudflare.
+- Не сканировались IP Cloudflare и общие хостинги: это затронуло бы посторонние сайты.
+
+6. КАК ПЕРЕПРОВЕРИТЬ ПАССИВНО
+  dig +short <domain> A/AAAA/NS/MX/TXT
+  whois <domain>
+  curl -s https://rdap.org/domain/<domain>
+  curl -s 'https://api.certspotter.com/v1/issuances?domain=<domain>&include_subdomains=true&expand=dns_names'
+  curl -s https://internetdb.shodan.io/<ip>        # публичная база, не сканирование
+  curl -s 'http://web.archive.org/cdx/search/cdx?url=<domain>&output=json&limit=5'
+
+7. ОГРАНИЧЕНИЯ
+- RDAP для .buzz/.pics недоступен через rdap.org — использован WHOIS.
+- Certificate Transparency: для lupacarigambar.com и meubelkayumurah.pics получен HTTP 429.
+- Архив Wayback: по zeltopia.com ранее фиксировались страницы с 2010 г.; массовый опрос CDX
+  в этот раз не удался (ограничение API).
+- IP-адреса за Cloudflare Spectrum (77.232.140.x) не раскрывают фактический origin.
+

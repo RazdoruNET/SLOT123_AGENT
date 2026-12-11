@@ -8,6 +8,7 @@
 - Ключевое сравнение: 00_pgduma_normal.jpg (обычный браузер) и 01_...png (User-Agent Googlebot) —
   один и тот же URL, разное содержимое.
 - Раздел 2.1 отчёта и файлы 12–15 — данные о владельце/инфраструктуре zeltopia.com (WHOIS/RDAP, CT, соседние поддомены).
+- Сетевые данные (DNS/WHOIS/RDAP/CT/ASN) сведены в 16_passive_osint.txt; это пассивный сбор, без сканирования.
 - Целостность: shasum -a 256 -c SHA256SUMS.txt
 
 МЕТОДИКА
@@ -117,6 +118,11 @@ Otchet_FSB_2026-12-11.txt
   Размер: 196484 байт
   SHA-256: 60c1ee55c63e21a788f6970e43f4969cae27ccad39c6a752bae304cdcdde41fc
   Описание: Скриншот https://shukaku.zeltopia.com/ — страница SLOT123 (DAFTAR / LOGIN / LIVE CHAT 24/7).
+
+16_passive_osint.txt
+  Размер: 7435 байт
+  SHA-256: a5bd02e3520f83f8f214dd602b667ee61dc9a58f0a55896218fb9c629bde110c
+  Описание: Пассивная сетевая разведка по доменам кампании: DNS, WHOIS/RDAP, Certificate Transparency, ASN, публичная база Shodan InternetDB, HTTP-заголовки. Активное сканирование портов/сервисов не выполнялось.
 
 ОГРАНИЧЕНИЯ ФИКСАЦИИ
 - Виджет чата LiveChat не отрисовывается в сети фиксации (CDN закрывает загрузку модулей,

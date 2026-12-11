@@ -148,10 +148,17 @@ https://twitter.com/SLOT123, https://www.instagram.com/SLOT123.
       по данным Certificate Transparency (CertSpotter);
   14) 14_jakarta_zeltopia.png, 15) 15_shukaku_zeltopia.png — скриншоты
       поддоменов jakarta.zeltopia.com и shukaku.zeltopia.com со страницами
-      SLOT123 (DAFTAR / LOGIN / LIVE CHAT 24/7).
+      SLOT123 (DAFTAR / LOGIN / LIVE CHAT 24/7);
+  16) 16_passive_osint.txt — пассивная сетевая разведка по всем доменам
+      кампании (DNS, WHOIS/RDAP, Certificate Transparency, публичная база
+      Shodan InternetDB, HTTP-заголовки), выполненная без активного
+      сканирования портов и сервисов.
 
-Ограничение: страница чата LiveChat открывается, но виджет в сети фиксации
-не отрисовывается (CDN cdn.livechatinc.com закрывает загрузку модулей), поэтому
+Ограничение: активное сканирование портов/сервисов не производилось —
+оно требует разрешения владельца ресурсов либо следственных действий и могло
+быть выполнено только уполномоченным органом; пассивные данные сведены
+в файле 16_passive_osint.txt. Страница чата LiveChat открывается, но виджет
+в сети фиксации не отрисовывается (CDN cdn.livechatinc.com закрывает загрузку модулей), поэтому
 скриншот окна чата не прилагается; ссылка и её размещение зафиксированы
 в файле 03_slot123_landing_full.html.
 
